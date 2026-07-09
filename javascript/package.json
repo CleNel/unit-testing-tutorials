@@ -1,0 +1,13 @@
+{
+  "name": "unit-testing-tutorials-js",
+  "version": "1.0.0",
+  "private": true,
+  "description": "JavaScript/Jest track of the Unit Testing Tutorials repo",
+  "scripts": {
+    "test": "jest",
+    "test:coverage": "jest --coverage"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0"
+  }
+}
