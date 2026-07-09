@@ -1,0 +1,25 @@
+# Node
+javascript/node_modules/
+javascript/coverage/
+npm-debug.log*
+
+# Python
+python/__pycache__/
+python/**/__pycache__/
+python/.pytest_cache/
+python/*.egg-info/
+python/.venv/
+python/venv/
+*.pyc
+
+# Java / Maven
+java/target/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/
+.idea/
+*.swp
