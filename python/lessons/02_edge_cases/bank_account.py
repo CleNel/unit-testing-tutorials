@@ -1,0 +1,25 @@
+class InsufficientFundsError(Exception):
+    pass
+
+
+class BankAccount:
+    def __init__(self, initial_balance=0):
+        if initial_balance < 0:
+            raise ValueError("Initial balance cannot be negative")
+        self.balance = initial_balance
+
+    def deposit(self, amount):
+        if amount <= 0:
+            raise ValueError("Deposit amount must be positive")
+        self.balance += amount
+        return self.balance
+
+    def withdraw(self, amount):
+        if amount <= 0:
+            raise ValueError("Withdrawal amount must be positive")
+        if amount > self.balance:
+            raise InsufficientFundsError(
+                f"Cannot withdraw {amount}; balance is only {self.balance}"
+            )
+        self.balance -= amount
+        return self.balance
