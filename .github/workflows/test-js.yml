@@ -11,6 +11,7 @@ on:
     paths:
       - "javascript/**"
       - ".github/workflows/test-js.yml"
+  workflow_dispatch:
 
 defaults:
   run:
