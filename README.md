@@ -1,10 +1,8 @@
 # Unit Testing Tutorials
 
-[![JavaScript Tests](https://github.com/YOUR_USERNAME/unit-testing-tutorials/actions/workflows/test-js.yml/badge.svg)](https://github.com/YOUR_USERNAME/unit-testing-tutorials/actions/workflows/test-js.yml)
-[![Python Tests](https://github.com/YOUR_USERNAME/unit-testing-tutorials/actions/workflows/test-python.yml/badge.svg)](https://github.com/YOUR_USERNAME/unit-testing-tutorials/actions/workflows/test-python.yml)
-[![Java Tests](https://github.com/YOUR_USERNAME/unit-testing-tutorials/actions/workflows/test-java.yml/badge.svg)](https://github.com/YOUR_USERNAME/unit-testing-tutorials/actions/workflows/test-java.yml)
-
-> **Note:** replace `YOUR_USERNAME` above with your GitHub username once this repo is pushed, so the badges point at your own Actions runs.
+[![JavaScript Tests](https://github.com/CleNel/unit-testing-tutorials/actions/workflows/test-js.yml/badge.svg)](https://github.com/CleNel/unit-testing-tutorials/actions/workflows/test-js.yml)
+[![Python Tests](https://github.com/CleNel/unit-testing-tutorials/actions/workflows/test-python.yml/badge.svg)](https://github.com/CleNel/unit-testing-tutorials/actions/workflows/test-python.yml)
+[![Java Tests](https://github.com/CleNel/unit-testing-tutorials/actions/workflows/test-java.yml/badge.svg)](https://github.com/CleNel/unit-testing-tutorials/actions/workflows/test-java.yml)
 
 A hands-on tutorial for learning **unit testing fundamentals**, taught the same way in three languages: **JavaScript (Jest)**, **Python (pytest)**, and **Java (JUnit 5 + Mockito)**. Each language track implements the exact same four lessons, so you can see how one testing idea — assertions, edge cases, mocking, TDD — plays out differently (and similarly) across ecosystems.
 
